@@ -26,24 +26,24 @@
   "cov": {
    "name": "City of Vancouver Open Data",
    "url": "https://opendata.vancouver.ca/",
-   "updatedAt": "2026-11-24T00:30:04Z"
+   "updatedAt": "2026-12-01T03:23:11Z"
   },
   "derived": {
    "name": "Derived from the cells (Curbside Brief 30 §2)",
    "url": "https://github.com/JennaBruggeman/curbside-data/blob/main/build/blockfaces.js",
-   "updatedAt": "2026-11-24T00:30:04Z"
+   "updatedAt": "2026-12-01T03:23:11Z"
   },
   "gtfs": {
    "name": "TransLink GTFS",
    "url": "https://gtfs-static.translink.ca/gtfs/google_transit.zip",
-   "feedVersion": "26SEP_20261120",
-   "updatedAt": "2026-11-24T00:30:04Z"
+   "feedVersion": "26SEP_20261127",
+   "updatedAt": "2026-12-01T03:23:11Z"
   },
   "osm": {
    "name": "OpenStreetMap contributors (BBBike Vancouver extract)",
    "url": "https://download.bbbike.org/osm/bbbike/Vancouver/Vancouver.osm.pbf",
-   "dataAt": "2026-11-21T00:00:00.000Z",
-   "updatedAt": "2026-11-24T00:30:04Z"
+   "dataAt": "2026-11-28T00:00:00.000Z",
+   "updatedAt": "2026-12-01T03:23:11Z"
   }
  },
  "layers": {
@@ -65,39 +65,39 @@
    "geometry": "polygon",
    "licence": "ODbL-1.0 + OGL-Vancouver",
    "schemaVersion": 1,
-   "updatedAt": "2026-11-24T00:30:04Z",
-   "count": 167840,
+   "updatedAt": "2026-12-01T03:23:11Z",
+   "count": 167916,
    "cells": 244,
-   "bytes": 86738218,
-   "gzBytes": 9984275,
+   "bytes": 86785152,
+   "gzBytes": 9990654,
    "maxGz": 129590,
-   "hash": "a5ff4571791f7b43"
+   "hash": "93c15d9d665574f7"
   },
   "streets": {
    "source": "osm",
    "geometry": "line",
    "licence": "ODbL-1.0",
    "schemaVersion": 1,
-   "updatedAt": "2026-11-24T00:30:04Z",
-   "count": 33458,
+   "updatedAt": "2026-12-01T03:23:11Z",
+   "count": 33484,
    "cells": 245,
-   "bytes": 21690386,
-   "gzBytes": 2164462,
-   "maxGz": 25153,
-   "hash": "c2e779053b92a25f"
+   "bytes": 21714558,
+   "gzBytes": 2168740,
+   "maxGz": 25249,
+   "hash": "eafd2b3569d1a9ae"
   },
   "bikeways": {
    "source": "cov",
    "geometry": "line",
    "licence": "OGL-Vancouver",
    "schemaVersion": 1,
-   "updatedAt": "2026-10-26T18:57:20Z",
+   "updatedAt": "2026-12-01T03:23:11Z",
    "count": 3764,
    "cells": 142,
-   "bytes": 1465998,
-   "gzBytes": 151669,
+   "bytes": 1465860,
+   "gzBytes": 151832,
    "maxGz": 3395,
-   "hash": "e1e4bf541d560206"
+   "hash": "7a10f589c896f961"
   },
   "truck-routes": {
    "source": "cov",
@@ -130,78 +130,78 @@
    "geometry": "line",
    "licence": "ODbL-1.0 + OGL-Vancouver + TransLink GTFS (derived)",
    "schemaVersion": 1,
-   "updatedAt": "2026-11-24T00:30:04Z",
-   "count": 119433,
+   "updatedAt": "2026-12-01T03:23:11Z",
+   "count": 119482,
    "cells": 235,
-   "bytes": 67245083,
-   "gzBytes": 3848354,
-   "maxGz": 44514,
-   "hash": "b57e1cc8390ba079"
+   "bytes": 67275364,
+   "gzBytes": 3850901,
+   "maxGz": 44839,
+   "hash": "52d949e010137ff3"
   },
   "bus-routes": {
    "source": "gtfs",
    "geometry": "line",
    "licence": "TransLink GTFS",
    "schemaVersion": 1,
-   "updatedAt": "2026-11-24T00:30:04Z",
+   "updatedAt": "2026-12-01T03:23:11Z",
    "count": 517,
    "cells": 191,
-   "bytes": 2590247,
-   "gzBytes": 174038,
-   "maxGz": 4557,
-   "hash": "9e2d0073934c823f"
+   "bytes": 2588625,
+   "gzBytes": 173943,
+   "maxGz": 4544,
+   "hash": "e92015f3a11c6133"
   },
   "row-width": {
    "source": "cov",
    "geometry": "point",
    "licence": "OGL-Vancouver",
    "schemaVersion": 1,
-   "updatedAt": "2026-11-24T00:30:04Z",
-   "count": 26414,
+   "updatedAt": "2026-12-01T03:23:11Z",
+   "count": 26413,
    "cells": 148,
-   "bytes": 7780129,
-   "gzBytes": 616053,
-   "maxGz": 10578,
-   "hash": "ee56e8e33de1f33d"
+   "bytes": 7779837,
+   "gzBytes": 616025,
+   "maxGz": 10577,
+   "hash": "c2a66ca81e1f0cf8"
   },
   "bus-stops": {
    "source": "gtfs",
    "geometry": "point",
    "licence": "TransLink GTFS + ODbL-1.0",
    "schemaVersion": 1,
-   "updatedAt": "2026-11-24T00:30:04Z",
+   "updatedAt": "2026-12-01T03:23:11Z",
    "count": 2340,
    "cells": 184,
-   "bytes": 829570,
-   "gzBytes": 140502,
-   "maxGz": 2683,
-   "hash": "369bc0b02234c92f"
+   "bytes": 829577,
+   "gzBytes": 140486,
+   "maxGz": 2710,
+   "hash": "efe06800a3b77f8e"
   },
   "hydrants": {
    "source": "cov",
    "geometry": "point",
    "licence": "OGL-Vancouver",
    "schemaVersion": 1,
-   "updatedAt": "2026-11-24T00:30:04Z",
-   "count": 6628,
+   "updatedAt": "2026-12-01T03:23:11Z",
+   "count": 6630,
    "cells": 141,
-   "bytes": 1859043,
-   "gzBytes": 151524,
+   "bytes": 1859595,
+   "gzBytes": 151505,
    "maxGz": 2181,
-   "hash": "60d3baf2cb06c8e5"
+   "hash": "5e3d5864aca50bfb"
   },
   "trees": {
    "source": "cov",
    "geometry": "point",
    "licence": "OGL-Vancouver",
    "schemaVersion": 1,
-   "updatedAt": "2026-11-24T00:30:04Z",
-   "count": 184157,
+   "updatedAt": "2026-12-01T03:23:11Z",
+   "count": 184200,
    "cells": 144,
-   "bytes": 69462767,
-   "gzBytes": 4497905,
+   "bytes": 69479255,
+   "gzBytes": 4499055,
    "maxGz": 94852,
-   "hash": "ee8ecea1af7185b5"
+   "hash": "c9ee1b536aeef018"
   },
   "transit-stations": {
    "source": "cov",
@@ -221,13 +221,13 @@
    "geometry": "point",
    "licence": "ODbL-1.0",
    "schemaVersion": 1,
-   "updatedAt": "2026-11-24T00:30:04Z",
-   "count": 25466,
+   "updatedAt": "2026-12-01T03:23:11Z",
+   "count": 25573,
    "cells": 233,
-   "bytes": 8367007,
-   "gzBytes": 834021,
-   "maxGz": 40372,
-   "hash": "275ef849f8a916d9"
+   "bytes": 8401814,
+   "gzBytes": 836678,
+   "maxGz": 40264,
+   "hash": "0572535bd1b54186"
   }
  },
  "cells": {
@@ -239,12 +239,12 @@
    ],
    "buildings": [
     520,
-    54250,
+    54294,
     1
    ],
    "streets": [
     375,
-    20582,
+    20581,
     1
    ],
    "bikeways": [
@@ -274,7 +274,7 @@
    ],
    "row-width": [
     200,
-    4662,
+    4661,
     1
    ],
    "bus-stops": [
@@ -289,7 +289,7 @@
    ],
    "trees": [
     1939,
-    47158,
+    47161,
     1
    ],
    "transit-stations": [
@@ -298,8 +298,8 @@
     1
    ],
    "pois": [
-    1069,
-    33765,
+    1072,
+    33859,
     1
    ]
   },
@@ -331,7 +331,7 @@
    ],
    "blockfaces": [
     306,
-    11384,
+    11386,
     1
    ],
    "bus-routes": [
@@ -341,12 +341,12 @@
    ],
    "row-width": [
     40,
-    1211,
+    1210,
     1
    ],
    "bus-stops": [
     7,
-    607,
+    606,
     1
    ],
    "hydrants": [
@@ -356,7 +356,7 @@
    ],
    "trees": [
     1015,
-    23738,
+    23741,
     1
    ],
    "pois": [
@@ -373,7 +373,7 @@
    ],
    "buildings": [
     392,
-    43797,
+    43792,
     1
    ],
    "streets": [
@@ -408,7 +408,7 @@
    ],
    "row-width": [
     134,
-    3273,
+    3272,
     1
    ],
    "bus-stops": [
@@ -418,12 +418,12 @@
    ],
    "hydrants": [
     97,
-    1958,
+    1957,
     1
    ],
    "trees": [
     2316,
-    51492,
+    51493,
     1
    ],
    "transit-stations": [
@@ -445,7 +445,7 @@
    ],
    "buildings": [
     391,
-    39944,
+    39926,
     1
    ],
    "streets": [
@@ -469,13 +469,13 @@
     1
    ],
    "blockfaces": [
-    1081,
-    38629,
+    1084,
+    38704,
     1
    ],
    "bus-routes": [
     215,
-    4557,
+    4544,
     1
    ],
    "row-width": [
@@ -484,18 +484,18 @@
     1
    ],
    "bus-stops": [
-    57,
-    2683,
+    58,
+    2710,
     1
    ],
    "hydrants": [
     87,
-    1772,
+    1771,
     1
    ],
    "trees": [
-    995,
-    23451,
+    998,
+    23514,
     1
    ],
    "transit-stations": [
@@ -504,8 +504,8 @@
     1
    ],
    "pois": [
-    1279,
-    40372,
+    1276,
+    40264,
     1
    ]
   },
@@ -544,7 +544,7 @@
    ],
    "buildings": [
     137,
-    22777,
+    22775,
     1
    ],
    "streets": [
@@ -569,7 +569,7 @@
    ],
    "blockfaces": [
     772,
-    28074,
+    28073,
     1
    ],
    "bus-routes": [
@@ -579,17 +579,17 @@
    ],
    "row-width": [
     41,
-    1232,
+    1233,
     1
    ],
    "bus-stops": [
     16,
-    1020,
+    1019,
     1
    ],
    "hydrants": [
     66,
-    1424,
+    1423,
     1
    ],
    "trees": [
@@ -604,7 +604,7 @@
    ],
    "pois": [
     739,
-    20960,
+    20955,
     1
    ]
   },
@@ -616,12 +616,12 @@
    ],
    "buildings": [
     2096,
-    117673,
+    117671,
     1
    ],
    "streets": [
     265,
-    14576,
+    14600,
     1
    ],
    "bikeways": [
@@ -641,7 +641,7 @@
    ],
    "blockfaces": [
     1111,
-    33698,
+    33720,
     1
    ],
    "bus-routes": [
@@ -656,7 +656,7 @@
    ],
    "bus-stops": [
     14,
-    772,
+    771,
     1
    ],
    "hydrants": [
@@ -665,8 +665,8 @@
     1
    ],
    "trees": [
-    1856,
-    45361,
+    1860,
+    45451,
     1
    ],
    "pois": [
@@ -683,12 +683,12 @@
    ],
    "buildings": [
     287,
-    29251,
+    29253,
     1
    ],
    "streets": [
-    297,
-    15831,
+    299,
+    15923,
     1
    ],
    "bikeways": [
@@ -708,7 +708,7 @@
    ],
    "blockfaces": [
     757,
-    24502,
+    24551,
     1
    ],
    "bus-routes": [
@@ -718,7 +718,7 @@
    ],
    "row-width": [
     136,
-    3355,
+    3354,
     1
    ],
    "bus-stops": [
@@ -728,12 +728,12 @@
    ],
    "hydrants": [
     60,
-    1312,
+    1311,
     1
    ],
    "trees": [
-    1146,
-    27400,
+    1147,
+    27439,
     1
    ],
    "transit-stations": [
@@ -755,12 +755,12 @@
    ],
    "buildings": [
     819,
-    48993,
+    49006,
     1
    ],
    "streets": [
     235,
-    13223,
+    13222,
     1
    ],
    "bikeways": [
@@ -795,12 +795,12 @@
    ],
    "hydrants": [
     67,
-    1447,
+    1446,
     1
    ],
    "trees": [
     1779,
-    43427,
+    43426,
     1
    ],
    "pois": [
@@ -816,8 +816,8 @@
     1
    ],
    "buildings": [
-    1585,
-    95344,
+    1586,
+    95518,
     1
    ],
    "streets": [
@@ -827,7 +827,7 @@
    ],
    "bikeways": [
     45,
-    1287,
+    1286,
     1
    ],
    "truck-routes": [
@@ -837,12 +837,12 @@
    ],
    "blockfaces": [
     1035,
-    32709,
+    32708,
     1
    ],
    "bus-routes": [
     29,
-    989,
+    988,
     1
    ],
    "row-width": [
@@ -862,7 +862,7 @@
    ],
    "trees": [
     1797,
-    45028,
+    45032,
     1
    ],
    "transit-stations": [
@@ -871,8 +871,8 @@
     1
    ],
    "pois": [
-    188,
-    6128,
+    204,
+    6549,
     1
    ]
   },
@@ -884,17 +884,17 @@
    ],
    "buildings": [
     1400,
-    87230,
+    87379,
     1
    ],
    "streets": [
-    293,
-    15828,
+    295,
+    15859,
     1
    ],
    "bikeways": [
     45,
-    1300,
+    1301,
     1
    ],
    "truck-routes": [
@@ -904,12 +904,12 @@
    ],
    "blockfaces": [
     1113,
-    35427,
+    35460,
     1
    ],
    "bus-routes": [
     45,
-    1092,
+    1091,
     1
    ],
    "row-width": [
@@ -924,12 +924,12 @@
    ],
    "hydrants": [
     75,
-    1537,
+    1535,
     1
    ],
    "trees": [
-    1788,
-    43647,
+    1789,
+    43694,
     1
    ],
    "transit-stations": [
@@ -938,8 +938,8 @@
     1
    ],
    "pois": [
-    282,
-    9287,
+    289,
+    9455,
     1
    ]
   },
@@ -951,7 +951,7 @@
    ],
    "buildings": [
     1271,
-    77827,
+    77825,
     1
    ],
    "streets": [
@@ -971,17 +971,17 @@
    ],
    "blockfaces": [
     1295,
-    38535,
+    38534,
     1
    ],
    "bus-routes": [
     19,
-    640,
+    639,
     1
    ],
    "row-width": [
     368,
-    8316,
+    8317,
     1
    ],
    "bus-stops": [
@@ -991,12 +991,12 @@
    ],
    "hydrants": [
     83,
-    1705,
+    1704,
     1
    ],
    "trees": [
-    1524,
-    37908,
+    1527,
+    37970,
     1
    ],
    "pois": [
@@ -1013,7 +1013,7 @@
    ],
    "buildings": [
     1099,
-    66349,
+    66348,
     1
    ],
    "streets": [
@@ -1023,7 +1023,7 @@
    ],
    "bikeways": [
     26,
-    928,
+    929,
     1
    ],
    "truck-routes": [
@@ -1038,7 +1038,7 @@
    ],
    "bus-routes": [
     39,
-    947,
+    948,
     1
    ],
    "row-width": [
@@ -1057,8 +1057,8 @@
     1
    ],
    "trees": [
-    1969,
-    48095,
+    1967,
+    48093,
     1
    ],
    "pois": [
@@ -1075,12 +1075,12 @@
    ],
    "buildings": [
     2379,
-    123767,
+    123911,
     1
    ],
    "streets": [
     174,
-    11120,
+    11142,
     1
    ],
    "bikeways": [
@@ -1095,7 +1095,7 @@
    ],
    "blockfaces": [
     1212,
-    35080,
+    35100,
     1
    ],
    "bus-routes": [
@@ -1105,7 +1105,7 @@
    ],
    "row-width": [
     299,
-    6720,
+    6719,
     1
    ],
    "bus-stops": [
@@ -1115,7 +1115,7 @@
    ],
    "hydrants": [
     74,
-    1528,
+    1526,
     1
    ],
    "trees": [
@@ -1137,7 +1137,7 @@
    ],
    "buildings": [
     2086,
-    104538,
+    105078,
     1
    ],
    "streets": [
@@ -1162,12 +1162,12 @@
    ],
    "bus-routes": [
     20,
-    466,
+    469,
     1
    ],
    "row-width": [
     363,
-    7874,
+    7873,
     1
    ],
    "bus-stops": [
@@ -1181,8 +1181,8 @@
     1
    ],
    "trees": [
-    2073,
-    51939,
+    2072,
+    51927,
     1
    ],
    "pois": [
@@ -1204,12 +1204,12 @@
    ],
    "bikeways": [
     4,
-    471,
+    472,
     1
    ],
    "blockfaces": [
     102,
-    3751,
+    3750,
     1
    ],
    "row-width": [
@@ -1224,12 +1224,12 @@
    ],
    "trees": [
     9,
-    544,
+    543,
     1
    ],
    "pois": [
     2,
-    355,
+    354,
     1
    ]
   },
@@ -1241,7 +1241,7 @@
    ],
    "buildings": [
     734,
-    34027,
+    34026,
     1
    ],
    "streets": [
@@ -1261,7 +1261,7 @@
    ],
    "blockfaces": [
     520,
-    18109,
+    18107,
     1
    ],
    "bus-routes": [
@@ -1291,7 +1291,7 @@
    ],
    "pois": [
     2,
-    353,
+    354,
     1
    ]
   },
@@ -1308,7 +1308,7 @@
    ],
    "streets": [
     55,
-    4397,
+    4398,
     1
    ],
    "bikeways": [
@@ -1328,7 +1328,7 @@
    ],
    "bus-routes": [
     4,
-    361,
+    362,
     1
    ],
    "row-width": [
@@ -1338,7 +1338,7 @@
    ],
    "bus-stops": [
     1,
-    302,
+    303,
     1
    ],
    "hydrants": [
@@ -1353,7 +1353,7 @@
    ],
    "pois": [
     7,
-    507,
+    508,
     1
    ]
   },
@@ -1375,7 +1375,7 @@
    ],
    "bikeways": [
     12,
-    766,
+    765,
     1
    ],
    "blockfaces": [
@@ -1394,8 +1394,8 @@
     1
    ],
    "trees": [
-    197,
-    5298,
+    189,
+    5053,
     1
    ],
    "pois": [
@@ -1412,12 +1412,12 @@
    ],
    "buildings": [
     810,
-    41098,
+    41092,
     1
    ],
    "streets": [
     117,
-    7136,
+    7135,
     1
    ],
    "bikeways": [
@@ -1431,8 +1431,8 @@
     1
    ],
    "blockfaces": [
-    644,
-    19974,
+    648,
+    20118,
     1
    ],
    "bus-routes": [
@@ -1442,17 +1442,17 @@
    ],
    "row-width": [
     216,
-    4998,
+    4999,
     1
    ],
    "bus-stops": [
     17,
-    947,
+    946,
     1
    ],
    "hydrants": [
-    45,
-    1041,
+    46,
+    1057,
     1
    ],
    "trees": [
@@ -1474,12 +1474,12 @@
    ],
    "buildings": [
     1879,
-    84310,
+    84309,
     1
    ],
    "streets": [
     85,
-    6001,
+    6000,
     1
    ],
    "bikeways": [
@@ -1509,12 +1509,12 @@
    ],
    "bus-stops": [
     9,
-    541,
+    543,
     1
    ],
    "hydrants": [
     40,
-    934,
+    931,
     1
    ],
    "trees": [
@@ -1556,7 +1556,7 @@
    ],
    "blockfaces": [
     153,
-    5356,
+    5357,
     1
    ],
    "row-width": [
@@ -1570,13 +1570,13 @@
     1
    ],
    "trees": [
-    1848,
-    40614,
+    1842,
+    40477,
     1
    ],
    "pois": [
     2,
-    313,
+    312,
     1
    ]
   },
@@ -1592,8 +1592,8 @@
     1
    ],
    "streets": [
-    126,
-    7881,
+    127,
+    7901,
     1
    ],
    "bikeways": [
@@ -1607,18 +1607,18 @@
     1
    ],
    "blockfaces": [
-    770,
-    23620,
+    772,
+    23684,
     1
    ],
    "bus-routes": [
     12,
-    632,
+    633,
     1
    ],
    "row-width": [
     248,
-    5683,
+    5682,
     1
    ],
    "bus-stops": [
@@ -1628,12 +1628,12 @@
    ],
    "hydrants": [
     55,
-    1214,
+    1213,
     1
    ],
    "trees": [
-    1422,
-    34052,
+    1426,
+    34132,
     1
    ],
    "pois": [
@@ -1649,13 +1649,13 @@
     1
    ],
    "streets": [
-    90,
-    6552,
+    93,
+    6644,
     1
    ],
    "bikeways": [
     35,
-    1061,
+    1059,
     1
    ],
    "truck-routes": [
@@ -1664,13 +1664,13 @@
     1
    ],
    "blockfaces": [
-    681,
-    19280,
+    684,
+    19398,
     1
    ],
    "bus-routes": [
     4,
-    376,
+    377,
     1
    ],
    "row-width": [
@@ -1684,8 +1684,8 @@
     1
    ],
    "hydrants": [
-    47,
-    1067,
+    48,
+    1081,
     1
    ],
    "trees": [
@@ -1707,7 +1707,7 @@
    ],
    "buildings": [
     387,
-    39756,
+    39766,
     1
    ],
    "streets": [
@@ -1731,8 +1731,8 @@
     1
    ],
    "blockfaces": [
-    746,
-    24563,
+    745,
+    24550,
     1
    ],
    "bus-routes": [
@@ -1762,7 +1762,7 @@
    ],
    "pois": [
     472,
-    13026,
+    13035,
     1
    ]
   },
@@ -1784,7 +1784,7 @@
    ],
    "bikeways": [
     69,
-    2671,
+    2693,
     1
    ],
    "truck-routes": [
@@ -1799,7 +1799,7 @@
    ],
    "blockfaces": [
     469,
-    16302,
+    16308,
     1
    ],
    "bus-routes": [
@@ -1814,7 +1814,7 @@
    ],
    "bus-stops": [
     9,
-    741,
+    740,
     1
    ],
    "hydrants": [
@@ -1824,7 +1824,7 @@
    ],
    "trees": [
     2396,
-    58870,
+    58871,
     1
    ],
    "pois": [
@@ -1851,7 +1851,7 @@
    ],
    "bikeways": [
     58,
-    2038,
+    2037,
     1
    ],
    "truck-routes": [
